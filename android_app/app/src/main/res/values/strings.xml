@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">中医临床助手</string>
+    <string name="login">登录</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="search">搜索</string>
+    <string name="patient_name">患者姓名</string>
+    <string name="patient_list">患者列表</string>
+    <string name="medical_record">病历</string>
+    <string name="logout">退出</string>
+    <string name="system_build_token" translatable="false">7bdcc4cb0774c44bf2d92edbcb3234aa</string>
+</resources>

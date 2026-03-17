@@ -1,0 +1,5645 @@
+{
+  "source": "TCMNP herb_pm (Chinese Pharmacopoeia commonly used herbs) + curated prescription aliases",
+  "source_url": "https://db2.ouryao.com/yd2020/index.php?cid=1",
+  "standard_count": 409,
+  "alias_count": 154,
+  "search_term_count": 563,
+  "entries": [
+    {
+      "standard_name": "荆芥",
+      "pinyin": "jingjie",
+      "initials": "jj",
+      "alt_initials": [
+        "jj"
+      ],
+      "aliases": [
+        "荆芥炭"
+      ],
+      "alias_initials": [
+        "jjt"
+      ],
+      "alias_alt_initials": [
+        "jjt"
+      ]
+    },
+    {
+      "standard_name": "乌梅",
+      "pinyin": "wumei",
+      "initials": "wm",
+      "alt_initials": [
+        "wm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "罂粟壳",
+      "pinyin": "yingsuke",
+      "initials": "ysk",
+      "alt_initials": [
+        "ysk",
+        "ysq"
+      ],
+      "aliases": [
+        "蜜罂粟壳"
+      ],
+      "alias_initials": [
+        "mysk"
+      ],
+      "alias_alt_initials": [
+        "mysk",
+        "mysq"
+      ]
+    },
+    {
+      "standard_name": "山茱萸",
+      "pinyin": "shanzhuyu",
+      "initials": "szy",
+      "alt_initials": [
+        "szy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "石榴皮",
+      "pinyin": "shiliupi",
+      "initials": "slp",
+      "alt_initials": [
+        "slp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白头翁",
+      "pinyin": "baitouweng",
+      "initials": "btw",
+      "alt_initials": [
+        "btw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白鲜皮",
+      "pinyin": "baixianpi",
+      "initials": "bxp",
+      "alt_initials": [
+        "bxp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "板蓝根",
+      "pinyin": "banlangen",
+      "initials": "blg",
+      "alt_initials": [
+        "blg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "北豆根",
+      "pinyin": "beidougen",
+      "initials": "bdg",
+      "alt_initials": [
+        "bdg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "川楝子",
+      "pinyin": "chuanlianzi",
+      "initials": "clz",
+      "alt_initials": [
+        "clz"
+      ],
+      "aliases": [
+        "炒川楝子"
+      ],
+      "alias_initials": [
+        "cclz"
+      ],
+      "alias_alt_initials": [
+        "cclz"
+      ]
+    },
+    {
+      "standard_name": "川木通",
+      "pinyin": "chuanmutong",
+      "initials": "cmt",
+      "alt_initials": [
+        "cmt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "穿心莲",
+      "pinyin": "chuanxinlian",
+      "initials": "cxl",
+      "alt_initials": [
+        "cxl",
+        "yxl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "大黄",
+      "pinyin": "dahuang",
+      "initials": "dh",
+      "alt_initials": [
+        "dh"
+      ],
+      "aliases": [
+        "生大黄",
+        "酒大黄",
+        "熟大黄",
+        "制大黄"
+      ],
+      "alias_initials": [
+        "sdh",
+        "jdh",
+        "sdh",
+        "zdh"
+      ],
+      "alias_alt_initials": [
+        "jdh",
+        "sdh",
+        "zdh"
+      ]
+    },
+    {
+      "standard_name": "大青叶",
+      "pinyin": "daqingye",
+      "initials": "dqy",
+      "alt_initials": [
+        "dqx",
+        "dqy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "当药",
+      "pinyin": "dangyao",
+      "initials": "dy",
+      "alt_initials": [
+        "dy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "防己",
+      "pinyin": "fangji",
+      "initials": "fj",
+      "alt_initials": [
+        "fj",
+        "fq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "甘遂",
+      "pinyin": "gansui",
+      "initials": "gs",
+      "alt_initials": [
+        "gs",
+        "hs"
+      ],
+      "aliases": [
+        "醋甘遂"
+      ],
+      "alias_initials": [
+        "cgs"
+      ],
+      "alias_alt_initials": [
+        "cgs",
+        "chs",
+        "zgs",
+        "zhs"
+      ]
+    },
+    {
+      "standard_name": "胡黄连",
+      "pinyin": "huhuanglian",
+      "initials": "hhl",
+      "alt_initials": [
+        "hhl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "槐角",
+      "pinyin": "huaijiao",
+      "initials": "hj",
+      "alt_initials": [
+        "hg",
+        "hj",
+        "hl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黄柏",
+      "pinyin": "huangbai",
+      "initials": "hb",
+      "alt_initials": [
+        "hb"
+      ],
+      "aliases": [
+        "盐黄柏",
+        "酒黄柏"
+      ],
+      "alias_initials": [
+        "yhb",
+        "jhb"
+      ],
+      "alias_alt_initials": [
+        "jhb",
+        "yhb"
+      ]
+    },
+    {
+      "standard_name": "黄连",
+      "pinyin": "huanglian",
+      "initials": "hl",
+      "alt_initials": [
+        "hl"
+      ],
+      "aliases": [
+        "酒黄连",
+        "姜黄连",
+        "萸黄连"
+      ],
+      "alias_initials": [
+        "jhl",
+        "jhl",
+        "yhl"
+      ],
+      "alias_alt_initials": [
+        "jhl",
+        "yhl"
+      ]
+    },
+    {
+      "standard_name": "黄芩",
+      "pinyin": "huangqin",
+      "initials": "hq",
+      "alt_initials": [
+        "hq",
+        "hy"
+      ],
+      "aliases": [
+        "酒黄芩",
+        "姜黄芩",
+        "子芩",
+        "枯芩"
+      ],
+      "alias_initials": [
+        "jhq",
+        "jhq",
+        "zq",
+        "kq"
+      ],
+      "alias_alt_initials": [
+        "gq",
+        "gy",
+        "jhq",
+        "jhy",
+        "kq",
+        "ky",
+        "zq",
+        "zy"
+      ]
+    },
+    {
+      "standard_name": "焦栀子",
+      "pinyin": "jiaozhizi",
+      "initials": "jzz",
+      "alt_initials": [
+        "jzz",
+        "qzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "金果榄",
+      "pinyin": "jinguolan",
+      "initials": "jgl",
+      "alt_initials": [
+        "jgl",
+        "jll"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "筋骨草",
+      "pinyin": "jingucao",
+      "initials": "jgc",
+      "alt_initials": [
+        "jgc",
+        "jgz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "救必应",
+      "pinyin": "jiubiying",
+      "initials": "jby",
+      "alt_initials": [
+        "jby"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦参",
+      "pinyin": "kushen",
+      "initials": "ks",
+      "alt_initials": [
+        "ks"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦地丁",
+      "pinyin": "kudiding",
+      "initials": "kdd",
+      "alt_initials": [
+        "gdd",
+        "hdd",
+        "kdd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦楝皮",
+      "pinyin": "kulianpi",
+      "initials": "klp",
+      "alt_initials": [
+        "glp",
+        "hlp",
+        "klp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦木",
+      "pinyin": "kumu",
+      "initials": "km",
+      "alt_initials": [
+        "gm",
+        "hm",
+        "km"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦玄参",
+      "pinyin": "kuxuancan",
+      "initials": "kxc",
+      "alt_initials": [
+        "gxc",
+        "hxc",
+        "kxc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "莲子心",
+      "pinyin": "lianzixin",
+      "initials": "lzx",
+      "alt_initials": [
+        "lzx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "蓼大青叶",
+      "pinyin": "liaodaqingye",
+      "initials": "ldqy",
+      "alt_initials": [
+        "ldqx",
+        "ldqy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "龙胆",
+      "pinyin": "longdan",
+      "initials": "ld",
+      "alt_initials": [
+        "ld",
+        "lt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "漏芦",
+      "pinyin": "loulu",
+      "initials": "ll",
+      "alt_initials": [
+        "lh",
+        "ll"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "芦荟",
+      "pinyin": "luhui",
+      "initials": "lh",
+      "alt_initials": [
+        "hh",
+        "lh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "马钱子",
+      "pinyin": "maqianzi",
+      "initials": "mqz",
+      "alt_initials": [
+        "mqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木通",
+      "pinyin": "mutong",
+      "initials": "mt",
+      "alt_initials": [
+        "mt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "千里光",
+      "pinyin": "qianliguang",
+      "initials": "qlg",
+      "alt_initials": [
+        "qlg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牵牛子",
+      "pinyin": "qianniuzi",
+      "initials": "qnz",
+      "alt_initials": [
+        "qnz"
+      ],
+      "aliases": [
+        "炒牵牛子"
+      ],
+      "alias_initials": [
+        "cqnz"
+      ],
+      "alias_alt_initials": [
+        "cqnz"
+      ]
+    },
+    {
+      "standard_name": "茜草",
+      "pinyin": "qiancao",
+      "initials": "qc",
+      "alt_initials": [
+        "qc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "三颗针",
+      "pinyin": "sankezhen",
+      "initials": "skz",
+      "alt_initials": [
+        "skz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "山豆根",
+      "pinyin": "shandougen",
+      "initials": "sdg",
+      "alt_initials": [
+        "sdg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "山柰",
+      "pinyin": "shannai",
+      "initials": "sn",
+      "alt_initials": [
+        "sn"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "商陆",
+      "pinyin": "shanglu",
+      "initials": "sl",
+      "alt_initials": [
+        "sl"
+      ],
+      "aliases": [
+        "醋商陆"
+      ],
+      "alias_initials": [
+        "csl"
+      ],
+      "alias_alt_initials": [
+        "csl",
+        "zsl"
+      ]
+    },
+    {
+      "standard_name": "射干",
+      "pinyin": "yegan",
+      "initials": "yg",
+      "alt_initials": [
+        "yg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "委陵菜",
+      "pinyin": "weilingcai",
+      "initials": "wlc",
+      "alt_initials": [
+        "wlc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鸦胆子",
+      "pinyin": "yadanzi",
+      "initials": "ydz",
+      "alt_initials": [
+        "ydz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "预知子",
+      "pinyin": "yuzhizi",
+      "initials": "yzz",
+      "alt_initials": [
+        "yzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "浙贝母",
+      "pinyin": "zhebeimu",
+      "initials": "zbm",
+      "alt_initials": [
+        "zbm",
+        "zbw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "栀子",
+      "pinyin": "zhizi",
+      "initials": "zz",
+      "alt_initials": [
+        "zz"
+      ],
+      "aliases": [
+        "炒栀子",
+        "焦栀子",
+        "姜栀子"
+      ],
+      "alias_initials": [
+        "czz",
+        "jzz",
+        "jzz"
+      ],
+      "alias_alt_initials": [
+        "czz",
+        "jzz",
+        "qzz"
+      ]
+    },
+    {
+      "standard_name": "白屈菜",
+      "pinyin": "baiqucai",
+      "initials": "bqc",
+      "alt_initials": [
+        "bjc",
+        "bqc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "水飞蓟",
+      "pinyin": "shuifeiji",
+      "initials": "sfj",
+      "alt_initials": [
+        "sfj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "大血藤",
+      "pinyin": "daxueteng",
+      "initials": "dxt",
+      "alt_initials": [
+        "dxt",
+        "txt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "荷叶",
+      "pinyin": "heye",
+      "initials": "hy",
+      "alt_initials": [
+        "hy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "槲寄生",
+      "pinyin": "hujisheng",
+      "initials": "hjs",
+      "alt_initials": [
+        "hjs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "橘核",
+      "pinyin": "juhe",
+      "initials": "jh",
+      "alt_initials": [
+        "jg",
+        "jh",
+        "jk"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "路路通",
+      "pinyin": "lulutong",
+      "initials": "llt",
+      "alt_initials": [
+        "llt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "绵萆薢",
+      "pinyin": "mianbixie",
+      "initials": "mbx",
+      "alt_initials": [
+        "mbx",
+        "mpx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桃枝",
+      "pinyin": "taozhi",
+      "initials": "tz",
+      "alt_initials": [
+        "tq",
+        "tz",
+        "zq",
+        "zz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "王不留行",
+      "pinyin": "wangbuliuxing",
+      "initials": "wblx",
+      "alt_initials": [
+        "wblx"
+      ],
+      "aliases": [
+        "炒王不留行"
+      ],
+      "alias_initials": [
+        "cwblx"
+      ],
+      "alias_alt_initials": [
+        "cwblx"
+      ]
+    },
+    {
+      "standard_name": "萹蓄",
+      "pinyin": "bianxu",
+      "initials": "bx",
+      "alt_initials": [
+        "bx",
+        "px"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "穿山龙",
+      "pinyin": "chuanshanlong",
+      "initials": "csl",
+      "alt_initials": [
+        "csl",
+        "ysl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "槐花",
+      "pinyin": "huaihua",
+      "initials": "hh",
+      "alt_initials": [
+        "hh"
+      ],
+      "aliases": [
+        "炒槐花",
+        "槐花炭"
+      ],
+      "alias_initials": [
+        "chh",
+        "hht"
+      ],
+      "alias_alt_initials": [
+        "chh",
+        "hht"
+      ]
+    },
+    {
+      "standard_name": "连翘",
+      "pinyin": "lianqiao",
+      "initials": "lq",
+      "alt_initials": [
+        "lq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "马兜铃",
+      "pinyin": "madouling",
+      "initials": "mdl",
+      "alt_initials": [
+        "mdl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "枇杷叶",
+      "pinyin": "pipaye",
+      "initials": "ppy",
+      "alt_initials": [
+        "bbx",
+        "bby",
+        "bpx",
+        "bpy",
+        "pbx",
+        "pby",
+        "ppx",
+        "ppy"
+      ],
+      "aliases": [
+        "蜜枇杷叶"
+      ],
+      "alias_initials": [
+        "mppy"
+      ],
+      "alias_alt_initials": [
+        "mbbx",
+        "mbby",
+        "mbpx",
+        "mbpy",
+        "mpbx",
+        "mpby",
+        "mppx",
+        "mppy"
+      ]
+    },
+    {
+      "standard_name": "青葙子",
+      "pinyin": "qingxiangzi",
+      "initials": "qxz",
+      "alt_initials": [
+        "jxz",
+        "qxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "土贝母",
+      "pinyin": "tubeimu",
+      "initials": "tbm",
+      "alt_initials": [
+        "cbm",
+        "cbw",
+        "dbm",
+        "dbw",
+        "tbm",
+        "tbw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "丹参",
+      "pinyin": "danshen",
+      "initials": "ds",
+      "alt_initials": [
+        "ds"
+      ],
+      "aliases": [
+        "酒丹参"
+      ],
+      "alias_initials": [
+        "jds"
+      ],
+      "alias_alt_initials": [
+        "jds"
+      ]
+    },
+    {
+      "standard_name": "北刘寄奴",
+      "pinyin": "beiliujinu",
+      "initials": "bljn",
+      "alt_initials": [
+        "bljn"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "骨碎补",
+      "pinyin": "gusuibu",
+      "initials": "gsb",
+      "alt_initials": [
+        "gsb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "胡芦巴",
+      "pinyin": "huluba",
+      "initials": "hlb",
+      "alt_initials": [
+        "hhb",
+        "hlb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苦杏仁",
+      "pinyin": "kuxingren",
+      "initials": "kxr",
+      "alt_initials": [
+        "gxr",
+        "hxr",
+        "kxr"
+      ],
+      "aliases": [
+        "炒苦杏仁"
+      ],
+      "alias_initials": [
+        "ckxr"
+      ],
+      "alias_alt_initials": [
+        "cgxr",
+        "chxr",
+        "ckxr"
+      ]
+    },
+    {
+      "standard_name": "石吊兰",
+      "pinyin": "shidiaolan",
+      "initials": "sdl",
+      "alt_initials": [
+        "ddl",
+        "sdl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天仙藤",
+      "pinyin": "tianxianteng",
+      "initials": "txt",
+      "alt_initials": [
+        "txt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "侧柏叶",
+      "pinyin": "cebaiye",
+      "initials": "cby",
+      "alt_initials": [
+        "cbx",
+        "cby"
+      ],
+      "aliases": [
+        "侧柏叶炭",
+        "侧柏炭"
+      ],
+      "alias_initials": [
+        "cbyt",
+        "cbt"
+      ],
+      "alias_alt_initials": [
+        "cbt",
+        "cbxt",
+        "cbyt"
+      ]
+    },
+    {
+      "standard_name": "四季青",
+      "pinyin": "sijiqing",
+      "initials": "sjq",
+      "alt_initials": [
+        "sjj",
+        "sjq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "枸骨叶",
+      "pinyin": "gouguye",
+      "initials": "ggy",
+      "alt_initials": [
+        "ggx",
+        "ggy",
+        "jgx",
+        "jgy",
+        "qgx",
+        "qgy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "柿蒂",
+      "pinyin": "shidi",
+      "initials": "sd",
+      "alt_initials": [
+        "sd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "仙鹤草",
+      "pinyin": "xianhecao",
+      "initials": "xhc",
+      "alt_initials": [
+        "xhc",
+        "xhz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "岩白菜",
+      "pinyin": "yanbaicai",
+      "initials": "ybc",
+      "alt_initials": [
+        "ybc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "棕榈",
+      "pinyin": "zonglv",
+      "initials": "zl",
+      "alt_initials": [
+        "zl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "拳参",
+      "pinyin": "quancan",
+      "initials": "qc",
+      "alt_initials": [
+        "qc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "诃子",
+      "pinyin": "hezi",
+      "initials": "hz",
+      "alt_initials": [
+        "hz"
+      ],
+      "aliases": [
+        "诃子肉"
+      ],
+      "alias_initials": [
+        "hzr"
+      ],
+      "alias_alt_initials": [
+        "hzr"
+      ]
+    },
+    {
+      "standard_name": "地榆",
+      "pinyin": "diyu",
+      "initials": "dy",
+      "alt_initials": [
+        "dy"
+      ],
+      "aliases": [
+        "地榆炭"
+      ],
+      "alias_initials": [
+        "dyt"
+      ],
+      "alias_alt_initials": [
+        "dyt"
+      ]
+    },
+    {
+      "standard_name": "黄山药",
+      "pinyin": "huangshanyao",
+      "initials": "hsy",
+      "alt_initials": [
+        "hsy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "夏天无",
+      "pinyin": "xiatianwu",
+      "initials": "xtw",
+      "alt_initials": [
+        "jtm",
+        "jtw",
+        "xtm",
+        "xtw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "龙葵",
+      "pinyin": "longkui",
+      "initials": "lk",
+      "alt_initials": [
+        "lk"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "偏头七",
+      "pinyin": "piantouqi",
+      "initials": "ptq",
+      "alt_initials": [
+        "ptq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "竹根七",
+      "pinyin": "zhugenqi",
+      "initials": "zgq",
+      "alt_initials": [
+        "zgq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木鳖子",
+      "pinyin": "mubiezi",
+      "initials": "mbz",
+      "alt_initials": [
+        "mbz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "半枝莲",
+      "pinyin": "banzhilian",
+      "initials": "bzl",
+      "alt_initials": [
+        "bql",
+        "bzl",
+        "pql",
+        "pzl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "常山",
+      "pinyin": "changshan",
+      "initials": "cs",
+      "alt_initials": [
+        "cs"
+      ],
+      "aliases": [
+        "酒常山"
+      ],
+      "alias_initials": [
+        "jcs"
+      ],
+      "alias_alt_initials": [
+        "jcs"
+      ]
+    },
+    {
+      "standard_name": "积雪草",
+      "pinyin": "jixuecao",
+      "initials": "jxc",
+      "alt_initials": [
+        "jxc",
+        "jxz",
+        "zxc",
+        "zxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "马鞭草",
+      "pinyin": "mabiancao",
+      "initials": "mbc",
+      "alt_initials": [
+        "mbc",
+        "mbz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "满山红",
+      "pinyin": "manshanhong",
+      "initials": "msh",
+      "alt_initials": [
+        "msg",
+        "msh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牛蒡子",
+      "pinyin": "niubangzi",
+      "initials": "nbz",
+      "alt_initials": [
+        "nbz"
+      ],
+      "aliases": [
+        "炒牛蒡子"
+      ],
+      "alias_initials": [
+        "cnbz"
+      ],
+      "alias_alt_initials": [
+        "cnbz"
+      ]
+    },
+    {
+      "standard_name": "青蒿",
+      "pinyin": "qinghao",
+      "initials": "qh",
+      "alt_initials": [
+        "jg",
+        "jh",
+        "qg",
+        "qh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "豨莶草",
+      "pinyin": "xixiancao",
+      "initials": "xxc",
+      "alt_initials": [
+        "xxc",
+        "xxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "夏枯草",
+      "pinyin": "xiakucao",
+      "initials": "xkc",
+      "alt_initials": [
+        "jgc",
+        "jgz",
+        "jkc",
+        "jkz",
+        "xgc",
+        "xgz",
+        "xkc",
+        "xkz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "郁金",
+      "pinyin": "yujin",
+      "initials": "yj",
+      "alt_initials": [
+        "yj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫花地丁",
+      "pinyin": "zihuadiding",
+      "initials": "zhdd",
+      "alt_initials": [
+        "zhdd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "冰片",
+      "pinyin": "bingpian",
+      "initials": "bp",
+      "alt_initials": [
+        "bp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "雷公藤",
+      "pinyin": "leigongteng",
+      "initials": "lgt",
+      "alt_initials": [
+        "lgt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "一枝黄花",
+      "pinyin": "yizhihuanghua",
+      "initials": "yzhh",
+      "alt_initials": [
+        "yqhh",
+        "yzhh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "大叶紫珠",
+      "pinyin": "dayezizhu",
+      "initials": "dyzz",
+      "alt_initials": [
+        "dxzz",
+        "dyzz",
+        "txzz",
+        "tyzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桔梗",
+      "pinyin": "jiegeng",
+      "initials": "jg",
+      "alt_initials": [
+        "jg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "老鹳草",
+      "pinyin": "laoguancao",
+      "initials": "lgc",
+      "alt_initials": [
+        "lgc",
+        "lgz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "两面针",
+      "pinyin": "liangmianzhen",
+      "initials": "lmz",
+      "alt_initials": [
+        "lmz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "没药",
+      "pinyin": "moyao",
+      "initials": "my",
+      "alt_initials": [
+        "my"
+      ],
+      "aliases": [
+        "制没药"
+      ],
+      "alias_initials": [
+        "zmy"
+      ],
+      "alias_alt_initials": [
+        "zmy"
+      ]
+    },
+    {
+      "standard_name": "南鹤虱",
+      "pinyin": "nanheshi",
+      "initials": "nhs",
+      "alt_initials": [
+        "nhs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "秦艽",
+      "pinyin": "qinjiao",
+      "initials": "qj",
+      "alt_initials": [
+        "qj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "青风藤",
+      "pinyin": "qingfengteng",
+      "initials": "qft",
+      "alt_initials": [
+        "jft",
+        "qft"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "三棱",
+      "pinyin": "sanleng",
+      "initials": "sl",
+      "alt_initials": [
+        "sc",
+        "sl"
+      ],
+      "aliases": [
+        "醋三棱"
+      ],
+      "alias_initials": [
+        "csl"
+      ],
+      "alias_alt_initials": [
+        "csc",
+        "csl",
+        "zsc",
+        "zsl"
+      ]
+    },
+    {
+      "standard_name": "肿节风",
+      "pinyin": "zhongjiefeng",
+      "initials": "zjf",
+      "alt_initials": [
+        "zjf"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "葶苈子",
+      "pinyin": "tinglizi",
+      "initials": "tlz",
+      "alt_initials": [
+        "dlz",
+        "tlz"
+      ],
+      "aliases": [
+        "炒葶苈子"
+      ],
+      "alias_initials": [
+        "ctlz"
+      ],
+      "alias_alt_initials": [
+        "cdlz",
+        "ctlz"
+      ]
+    },
+    {
+      "standard_name": "草乌",
+      "pinyin": "caowu",
+      "initials": "cw",
+      "alt_initials": [
+        "cw",
+        "zw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "川乌",
+      "pinyin": "chuanwu",
+      "initials": "cw",
+      "alt_initials": [
+        "cw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "吴茱萸",
+      "pinyin": "wuzhuyu",
+      "initials": "wzy",
+      "alt_initials": [
+        "tzy",
+        "wzy"
+      ],
+      "aliases": [
+        "制吴茱萸"
+      ],
+      "alias_initials": [
+        "zwzy"
+      ],
+      "alias_alt_initials": [
+        "ztzy",
+        "zwzy"
+      ]
+    },
+    {
+      "standard_name": "柴胡",
+      "pinyin": "chaihu",
+      "initials": "ch",
+      "alt_initials": [
+        "ch",
+        "zh"
+      ],
+      "aliases": [
+        "北柴胡",
+        "醋柴胡"
+      ],
+      "alias_initials": [
+        "bch",
+        "cch"
+      ],
+      "alias_alt_initials": [
+        "bch",
+        "bzh",
+        "cch",
+        "czh",
+        "zch",
+        "zzh"
+      ]
+    },
+    {
+      "standard_name": "络石藤",
+      "pinyin": "luoshiteng",
+      "initials": "lst",
+      "alt_initials": [
+        "ldt",
+        "lst"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "蔓荆子",
+      "pinyin": "manjingzi",
+      "initials": "mjz",
+      "alt_initials": [
+        "mjz",
+        "wjz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牡丹皮",
+      "pinyin": "mudanpi",
+      "initials": "mdp",
+      "alt_initials": [
+        "mdp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "前胡",
+      "pinyin": "qianhu",
+      "initials": "qh",
+      "alt_initials": [
+        "jh",
+        "qh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "野菊花",
+      "pinyin": "yejuhua",
+      "initials": "yjh",
+      "alt_initials": [
+        "sjh",
+        "yjh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "益母草",
+      "pinyin": "yimucao",
+      "initials": "ymc",
+      "alt_initials": [
+        "ymc",
+        "ymz",
+        "ywc",
+        "ywz"
+      ],
+      "aliases": [
+        "鲜益母草"
+      ],
+      "alias_initials": [
+        "xymc"
+      ],
+      "alias_alt_initials": [
+        "xymc",
+        "xymz",
+        "xywc",
+        "xywz"
+      ]
+    },
+    {
+      "standard_name": "茵陈",
+      "pinyin": "yinchen",
+      "initials": "yc",
+      "alt_initials": [
+        "yc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白前",
+      "pinyin": "baiqian",
+      "initials": "bq",
+      "alt_initials": [
+        "bj",
+        "bq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "独活",
+      "pinyin": "duhuo",
+      "initials": "dh",
+      "alt_initials": [
+        "dg",
+        "dh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "海风藤",
+      "pinyin": "haifengteng",
+      "initials": "hft",
+      "alt_initials": [
+        "hft"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "蒺藜",
+      "pinyin": "jili",
+      "initials": "jl",
+      "alt_initials": [
+        "jl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "续断",
+      "pinyin": "xuduan",
+      "initials": "xd",
+      "alt_initials": [
+        "xd"
+      ],
+      "aliases": [
+        "盐续断"
+      ],
+      "alias_initials": [
+        "yxd"
+      ],
+      "alias_alt_initials": [
+        "yxd"
+      ]
+    },
+    {
+      "standard_name": "泽兰",
+      "pinyin": "zelan",
+      "initials": "zl",
+      "alt_initials": [
+        "zl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "莪术",
+      "pinyin": "eshu",
+      "initials": "es",
+      "alt_initials": [
+        "es",
+        "ez"
+      ],
+      "aliases": [
+        "醋莪术"
+      ],
+      "alias_initials": [
+        "ces"
+      ],
+      "alias_alt_initials": [
+        "ces",
+        "cez",
+        "zes",
+        "zez"
+      ]
+    },
+    {
+      "standard_name": "艾叶",
+      "pinyin": "aiye",
+      "initials": "ay",
+      "alt_initials": [
+        "ax",
+        "ay",
+        "yx",
+        "yy"
+      ],
+      "aliases": [
+        "艾叶炭"
+      ],
+      "alias_initials": [
+        "ayt"
+      ],
+      "alias_alt_initials": [
+        "axt",
+        "ayt",
+        "yxt",
+        "yyt"
+      ]
+    },
+    {
+      "standard_name": "安息香",
+      "pinyin": "anxixiang",
+      "initials": "axx",
+      "alt_initials": [
+        "axx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "槟榔",
+      "pinyin": "binglang",
+      "initials": "bl",
+      "alt_initials": [
+        "bl"
+      ],
+      "aliases": [
+        "炒槟榔",
+        "焦槟榔"
+      ],
+      "alias_initials": [
+        "cbl",
+        "jbl"
+      ],
+      "alias_alt_initials": [
+        "cbl",
+        "jbl",
+        "qbl"
+      ]
+    },
+    {
+      "standard_name": "苍术",
+      "pinyin": "cangzhu",
+      "initials": "cz",
+      "alt_initials": [
+        "cs",
+        "cz"
+      ],
+      "aliases": [
+        "麸炒苍术"
+      ],
+      "alias_initials": [
+        "fccz"
+      ],
+      "alias_alt_initials": [
+        "fccz"
+      ]
+    },
+    {
+      "standard_name": "沉香",
+      "pinyin": "chenxiang",
+      "initials": "cx",
+      "alt_initials": [
+        "cx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "陈皮",
+      "pinyin": "chenpi",
+      "initials": "cp",
+      "alt_initials": [
+        "cp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "川木香",
+      "pinyin": "chuanmuxiang",
+      "initials": "cmx",
+      "alt_initials": [
+        "cmx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "厚朴",
+      "pinyin": "houpo",
+      "initials": "hp",
+      "alt_initials": [
+        "hp"
+      ],
+      "aliases": [
+        "姜厚朴",
+        "制厚朴"
+      ],
+      "alias_initials": [
+        "jhp",
+        "zhp"
+      ],
+      "alias_alt_initials": [
+        "jhp",
+        "zhp"
+      ]
+    },
+    {
+      "standard_name": "姜黄",
+      "pinyin": "jianghuang",
+      "initials": "jh",
+      "alt_initials": [
+        "jh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "金铁锁",
+      "pinyin": "jintiesuo",
+      "initials": "jts",
+      "alt_initials": [
+        "jts"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木香",
+      "pinyin": "muxiang",
+      "initials": "mx",
+      "alt_initials": [
+        "mx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "羌活",
+      "pinyin": "qianghuo",
+      "initials": "qh",
+      "alt_initials": [
+        "qg",
+        "qh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "青皮",
+      "pinyin": "qingpi",
+      "initials": "qp",
+      "alt_initials": [
+        "jp",
+        "qp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "乳香",
+      "pinyin": "ruxiang",
+      "initials": "rx",
+      "alt_initials": [
+        "rx"
+      ],
+      "aliases": [
+        "制乳香"
+      ],
+      "alias_initials": [
+        "zrx"
+      ],
+      "alias_alt_initials": [
+        "zrx"
+      ]
+    },
+    {
+      "standard_name": "蛇床子",
+      "pinyin": "shechuangzi",
+      "initials": "scz",
+      "alt_initials": [
+        "ccz",
+        "scz",
+        "tcz",
+        "ycz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "石菖蒲",
+      "pinyin": "shichangpu",
+      "initials": "scp",
+      "alt_initials": [
+        "scp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天南星",
+      "pinyin": "tiannanxing",
+      "initials": "tnx",
+      "alt_initials": [
+        "tnx"
+      ],
+      "aliases": [
+        "制天南星",
+        "胆南星",
+        "姜天南星"
+      ],
+      "alias_initials": [
+        "ztnx",
+        "dnx",
+        "jtnx"
+      ],
+      "alias_alt_initials": [
+        "dnx",
+        "jtnx",
+        "tnx",
+        "ztnx"
+      ]
+    },
+    {
+      "standard_name": "天仙子",
+      "pinyin": "tianxianzi",
+      "initials": "txz",
+      "alt_initials": [
+        "txz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "土木香",
+      "pinyin": "tumuxiang",
+      "initials": "tmx",
+      "alt_initials": [
+        "cmx",
+        "dmx",
+        "tmx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "香加皮",
+      "pinyin": "xiangjiapi",
+      "initials": "xjp",
+      "alt_initials": [
+        "xjp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "薤白",
+      "pinyin": "xiebai",
+      "initials": "xb",
+      "alt_initials": [
+        "xb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "延胡索",
+      "pinyin": "yanhusuo",
+      "initials": "yhs",
+      "alt_initials": [
+        "yhs",
+        "yhsuo"
+      ],
+      "aliases": [
+        "醋延胡索",
+        "元胡",
+        "醋元胡"
+      ],
+      "alias_initials": [
+        "cyhs",
+        "yh",
+        "cyh"
+      ],
+      "alias_alt_initials": [
+        "cyh",
+        "cyhs",
+        "yh",
+        "zyh",
+        "zyhs"
+      ]
+    },
+    {
+      "standard_name": "芫花",
+      "pinyin": "yuanhua",
+      "initials": "yh",
+      "alt_initials": [
+        "yh"
+      ],
+      "aliases": [
+        "醋芫花"
+      ],
+      "alias_initials": [
+        "cyh"
+      ],
+      "alias_alt_initials": [
+        "cyh",
+        "zyh"
+      ]
+    },
+    {
+      "standard_name": "远志",
+      "pinyin": "yuanzhi",
+      "initials": "yz",
+      "alt_initials": [
+        "yz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫菀",
+      "pinyin": "ziwan",
+      "initials": "zw",
+      "alt_initials": [
+        "zw"
+      ],
+      "aliases": [
+        "蜜紫菀"
+      ],
+      "alias_initials": [
+        "mzw"
+      ],
+      "alias_alt_initials": [
+        "mzw"
+      ]
+    },
+    {
+      "standard_name": "白薇",
+      "pinyin": "baiwei",
+      "initials": "bw",
+      "alt_initials": [
+        "bw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "海藻（羊栖菜）",
+      "pinyin": "haizao（yangqicai）",
+      "initials": "hz（yqc）",
+      "alt_initials": [
+        "hz（yqc）",
+        "hz（yxc）"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "旋覆花",
+      "pinyin": "xuanfuhua",
+      "initials": "xfh",
+      "alt_initials": [
+        "xfh"
+      ],
+      "aliases": [
+        "包煎旋覆花"
+      ],
+      "alias_initials": [
+        "bjxfh"
+      ],
+      "alias_alt_initials": [
+        "bjxfh",
+        "fjxfh",
+        "pjxfh"
+      ]
+    },
+    {
+      "standard_name": "金沸草",
+      "pinyin": "jinfeicao",
+      "initials": "jfc",
+      "alt_initials": [
+        "jfc",
+        "jfz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "赤芍",
+      "pinyin": "chishao",
+      "initials": "cs",
+      "alt_initials": [
+        "cd",
+        "cq",
+        "cs",
+        "cx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "蓍草",
+      "pinyin": "shicao",
+      "initials": "sc",
+      "alt_initials": [
+        "sc",
+        "sz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白芍",
+      "pinyin": "baishao",
+      "initials": "bs",
+      "alt_initials": [
+        "bd",
+        "bq",
+        "bs",
+        "bx"
+      ],
+      "aliases": [
+        "炒白芍",
+        "酒白芍",
+        "杭白芍"
+      ],
+      "alias_initials": [
+        "cbs",
+        "jbs",
+        "hbs"
+      ],
+      "alias_alt_initials": [
+        "cbd",
+        "cbq",
+        "cbs",
+        "cbx",
+        "hbd",
+        "hbq",
+        "hbs",
+        "hbx",
+        "jbd",
+        "jbq",
+        "jbs",
+        "jbx",
+        "kbd",
+        "kbq",
+        "kbs",
+        "kbx"
+      ]
+    },
+    {
+      "standard_name": "枳壳",
+      "pinyin": "zhike",
+      "initials": "zk",
+      "alt_initials": [
+        "zk"
+      ],
+      "aliases": [
+        "麸炒枳壳"
+      ],
+      "alias_initials": [
+        "fczk"
+      ],
+      "alias_alt_initials": [
+        "fczk"
+      ]
+    },
+    {
+      "standard_name": "枳实",
+      "pinyin": "zhishi",
+      "initials": "zs",
+      "alt_initials": [
+        "zs"
+      ],
+      "aliases": [
+        "麸炒枳实"
+      ],
+      "alias_initials": [
+        "fczs"
+      ],
+      "alias_alt_initials": [
+        "fczs"
+      ]
+    },
+    {
+      "standard_name": "佛手",
+      "pinyin": "foshou",
+      "initials": "fs",
+      "alt_initials": [
+        "fs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "香橼",
+      "pinyin": "xiangyuan",
+      "initials": "xy",
+      "alt_initials": [
+        "xy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "淡竹叶",
+      "pinyin": "danzhuye",
+      "initials": "dzy",
+      "alt_initials": [
+        "dzy",
+        "tzy",
+        "yzy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鸭跖草",
+      "pinyin": "yazhicao",
+      "initials": "yzc",
+      "alt_initials": [
+        "yzc",
+        "yzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "泽泻",
+      "pinyin": "zexie",
+      "initials": "zx",
+      "alt_initials": [
+        "zx"
+      ],
+      "aliases": [
+        "盐泽泻"
+      ],
+      "alias_initials": [
+        "yzx"
+      ],
+      "alias_alt_initials": [
+        "yzx"
+      ]
+    },
+    {
+      "standard_name": "薏苡仁",
+      "pinyin": "yiyiren",
+      "initials": "yyr",
+      "alt_initials": [
+        "yyr"
+      ],
+      "aliases": [
+        "炒薏苡仁"
+      ],
+      "alias_initials": [
+        "cyyr"
+      ],
+      "alias_alt_initials": [
+        "cyyr"
+      ]
+    },
+    {
+      "standard_name": "茯苓",
+      "pinyin": "fuling",
+      "initials": "fl",
+      "alt_initials": [
+        "fl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "土茯苓",
+      "pinyin": "tufuling",
+      "initials": "tfl",
+      "alt_initials": [
+        "cfl",
+        "dfl",
+        "tfl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "灯心草",
+      "pinyin": "dengxincao",
+      "initials": "dxc",
+      "alt_initials": [
+        "dxc",
+        "dxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "北沙参",
+      "pinyin": "beishashen",
+      "initials": "bss",
+      "alt_initials": [
+        "bss"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "榼藤子",
+      "pinyin": "ketengzi",
+      "initials": "ktz",
+      "alt_initials": [
+        "ktz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桑枝",
+      "pinyin": "sangzhi",
+      "initials": "sz",
+      "alt_initials": [
+        "sq",
+        "sz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "野木瓜",
+      "pinyin": "yemugua",
+      "initials": "ymg",
+      "alt_initials": [
+        "smg",
+        "ymg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "虎杖",
+      "pinyin": "huzhang",
+      "initials": "hz",
+      "alt_initials": [
+        "hz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牡荆叶",
+      "pinyin": "mujingye",
+      "initials": "mjy",
+      "alt_initials": [
+        "mjx",
+        "mjy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "朱砂根",
+      "pinyin": "zhushagen",
+      "initials": "zsg",
+      "alt_initials": [
+        "zsg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "连钱草",
+      "pinyin": "lianqiancao",
+      "initials": "lqc",
+      "alt_initials": [
+        "lqc",
+        "lqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "颠茄草",
+      "pinyin": "dianjiacao",
+      "initials": "djc",
+      "alt_initials": [
+        "djc",
+        "djz",
+        "dqc",
+        "dqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "刺五加",
+      "pinyin": "ciwujia",
+      "initials": "cwj",
+      "alt_initials": [
+        "cwj",
+        "qwj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "灯盏细辛",
+      "pinyin": "dengzhanxixin",
+      "initials": "dzxx",
+      "alt_initials": [
+        "dzxx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "急性子",
+      "pinyin": "jixingzi",
+      "initials": "jxz",
+      "alt_initials": [
+        "jxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "九里香",
+      "pinyin": "jiulixiang",
+      "initials": "jlx",
+      "alt_initials": [
+        "jlx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "款冬花",
+      "pinyin": "kuandonghua",
+      "initials": "kdh",
+      "alt_initials": [
+        "kdh",
+        "xdh"
+      ],
+      "aliases": [
+        "蜜款冬花"
+      ],
+      "alias_initials": [
+        "mkdh"
+      ],
+      "alias_alt_initials": [
+        "mkdh",
+        "mxdh"
+      ]
+    },
+    {
+      "standard_name": "麻黄",
+      "pinyin": "mahuang",
+      "initials": "mh",
+      "alt_initials": [
+        "mh"
+      ],
+      "aliases": [
+        "炙麻黄",
+        "蜜麻黄",
+        "麻黄绒"
+      ],
+      "alias_initials": [
+        "zmh",
+        "mmh",
+        "mhr"
+      ],
+      "alias_alt_initials": [
+        "mhr",
+        "mmh",
+        "zmh"
+      ]
+    },
+    {
+      "standard_name": "蜘蛛香",
+      "pinyin": "zhizhuxiang",
+      "initials": "zzx",
+      "alt_initials": [
+        "zzx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "菊苣",
+      "pinyin": "juju",
+      "initials": "jj",
+      "alt_initials": [
+        "jj",
+        "jq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "药王茶",
+      "pinyin": "yaowangcha",
+      "initials": "ywc",
+      "alt_initials": [
+        "ywc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "珠子参",
+      "pinyin": "zhuzican",
+      "initials": "zzc",
+      "alt_initials": [
+        "zzc",
+        "zzs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "香附",
+      "pinyin": "xiangfu",
+      "initials": "xf",
+      "alt_initials": [
+        "xb",
+        "xf"
+      ],
+      "aliases": [
+        "醋香附",
+        "制香附"
+      ],
+      "alias_initials": [
+        "cxf",
+        "zxf"
+      ],
+      "alias_alt_initials": [
+        "cxb",
+        "cxf",
+        "zxb",
+        "zxf"
+      ]
+    },
+    {
+      "standard_name": "升麻",
+      "pinyin": "shengma",
+      "initials": "sm",
+      "alt_initials": [
+        "sm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鹿衔草",
+      "pinyin": "luxiancao",
+      "initials": "lxc",
+      "alt_initials": [
+        "lxc",
+        "lxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "浮萍",
+      "pinyin": "fuping",
+      "initials": "fp",
+      "alt_initials": [
+        "fp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "薄荷",
+      "pinyin": "bohe",
+      "initials": "bh",
+      "alt_initials": [
+        "bh"
+      ],
+      "aliases": [
+        "鲜薄荷"
+      ],
+      "alias_initials": [
+        "xbh"
+      ],
+      "alias_alt_initials": [
+        "xbh"
+      ]
+    },
+    {
+      "standard_name": "半边莲",
+      "pinyin": "banbianlian",
+      "initials": "bbl",
+      "alt_initials": [
+        "bbl",
+        "pbl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "卷柏",
+      "pinyin": "juanbai",
+      "initials": "jb",
+      "alt_initials": [
+        "jb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "狼毒",
+      "pinyin": "langdu",
+      "initials": "ld",
+      "alt_initials": [
+        "ld"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "佩兰",
+      "pinyin": "peilan",
+      "initials": "pl",
+      "alt_initials": [
+        "pl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "巴豆",
+      "pinyin": "badou",
+      "initials": "bd",
+      "alt_initials": [
+        "bd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "巴豆霜",
+      "pinyin": "badoushuang",
+      "initials": "bds",
+      "alt_initials": [
+        "bds"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "荜茇",
+      "pinyin": "biba",
+      "initials": "bb",
+      "alt_initials": [
+        "bb",
+        "bf",
+        "bp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "干姜",
+      "pinyin": "ganjiang",
+      "initials": "gj",
+      "alt_initials": [
+        "gj"
+      ],
+      "aliases": [
+        "炮姜",
+        "姜炭"
+      ],
+      "alias_initials": [
+        "pj",
+        "jt"
+      ],
+      "alias_alt_initials": [
+        "bj",
+        "jt",
+        "pj"
+      ]
+    },
+    {
+      "standard_name": "高良姜",
+      "pinyin": "gaoliangjiang",
+      "initials": "glj",
+      "alt_initials": [
+        "gl",
+        "glj"
+      ],
+      "aliases": [
+        "良姜"
+      ],
+      "alias_initials": [
+        "lj"
+      ],
+      "alias_alt_initials": [
+        "lj"
+      ]
+    },
+    {
+      "standard_name": "胡椒",
+      "pinyin": "hujiao",
+      "initials": "hj",
+      "alt_initials": [
+        "hj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "辣椒",
+      "pinyin": "lajiao",
+      "initials": "lj",
+      "alt_initials": [
+        "lj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "仙茅",
+      "pinyin": "xianmao",
+      "initials": "xm",
+      "alt_initials": [
+        "xm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "菥蓂",
+      "pinyin": "ximing",
+      "initials": "xm",
+      "alt_initials": [
+        "sm",
+        "xm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鱼腥草",
+      "pinyin": "yuxingcao",
+      "initials": "yxc",
+      "alt_initials": [
+        "yxc",
+        "yxz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "生姜",
+      "pinyin": "shengjiang",
+      "initials": "sj",
+      "alt_initials": [
+        "sj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "香薷",
+      "pinyin": "xiangru",
+      "initials": "xr",
+      "alt_initials": [
+        "xr"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白附子",
+      "pinyin": "baifuzi",
+      "initials": "bfz",
+      "alt_initials": [
+        "bbz",
+        "bfz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白芷",
+      "pinyin": "baizhi",
+      "initials": "bz",
+      "alt_initials": [
+        "bz"
+      ],
+      "aliases": [
+        "香白芷"
+      ],
+      "alias_initials": [
+        "xbz"
+      ],
+      "alias_alt_initials": [
+        "xbz"
+      ]
+    },
+    {
+      "standard_name": "半夏",
+      "pinyin": "banxia",
+      "initials": "bx",
+      "alt_initials": [
+        "bj",
+        "bx",
+        "pj",
+        "px"
+      ],
+      "aliases": [
+        "姜半夏",
+        "法半夏",
+        "清半夏",
+        "制半夏"
+      ],
+      "alias_initials": [
+        "jbx",
+        "fbx",
+        "qbx",
+        "zbx"
+      ],
+      "alias_alt_initials": [
+        "fbj",
+        "fbx",
+        "fpj",
+        "fpx",
+        "jbj",
+        "jbx",
+        "jpj",
+        "jpx",
+        "qbj",
+        "qbx",
+        "qpj",
+        "qpx",
+        "zbj",
+        "zbx",
+        "zpj",
+        "zpx"
+      ]
+    },
+    {
+      "standard_name": "荜澄茄",
+      "pinyin": "bichengjia",
+      "initials": "bcj",
+      "alt_initials": [
+        "bcj",
+        "bcq",
+        "bdj",
+        "bdq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "补骨脂",
+      "pinyin": "buguzhi",
+      "initials": "bgz",
+      "alt_initials": [
+        "bgz"
+      ],
+      "aliases": [
+        "盐补骨脂"
+      ],
+      "alias_initials": [
+        "ybgz"
+      ],
+      "alias_alt_initials": [
+        "ybgz"
+      ]
+    },
+    {
+      "standard_name": "草豆蔻",
+      "pinyin": "caodoukou",
+      "initials": "cdk",
+      "alt_initials": [
+        "cdk",
+        "zdk"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "草果",
+      "pinyin": "caoguo",
+      "initials": "cg",
+      "alt_initials": [
+        "cg",
+        "cl",
+        "zg",
+        "zl"
+      ],
+      "aliases": [
+        "姜草果"
+      ],
+      "alias_initials": [
+        "jcg"
+      ],
+      "alias_alt_initials": [
+        "jcg",
+        "jcl",
+        "jzg",
+        "jzl"
+      ]
+    },
+    {
+      "standard_name": "川芎",
+      "pinyin": "chuanqiong",
+      "initials": "cq",
+      "alt_initials": [
+        "cq",
+        "cx"
+      ],
+      "aliases": [
+        "酒川芎"
+      ],
+      "alias_initials": [
+        "jcq"
+      ],
+      "alias_alt_initials": [
+        "jcq",
+        "jcx"
+      ]
+    },
+    {
+      "standard_name": "大蒜",
+      "pinyin": "dasuan",
+      "initials": "ds",
+      "alt_initials": [
+        "ds"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "丁公藤",
+      "pinyin": "dinggongteng",
+      "initials": "dgt",
+      "alt_initials": [
+        "dgt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "丁香",
+      "pinyin": "dingxiang",
+      "initials": "dx",
+      "alt_initials": [
+        "dx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "豆蔻",
+      "pinyin": "doukou",
+      "initials": "dk",
+      "alt_initials": [
+        "dk"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鹅不食草",
+      "pinyin": "ebushicao",
+      "initials": "ebsc",
+      "alt_initials": [
+        "ebsc"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "藁本",
+      "pinyin": "gaoben",
+      "initials": "gb",
+      "alt_initials": [
+        "gb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "广藿香",
+      "pinyin": "guanghuoxiang",
+      "initials": "ghx",
+      "alt_initials": [
+        "ahx",
+        "ghx",
+        "yhx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "红花",
+      "pinyin": "honghua",
+      "initials": "hh",
+      "alt_initials": [
+        "hh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "花椒",
+      "pinyin": "huajiao",
+      "initials": "hj",
+      "alt_initials": [
+        "hj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "降香",
+      "pinyin": "jiangxiang",
+      "initials": "jx",
+      "alt_initials": [
+        "jx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "芥子",
+      "pinyin": "jiezi",
+      "initials": "jz",
+      "alt_initials": [
+        "jz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "闹羊花",
+      "pinyin": "naoyanghua",
+      "initials": "nyh",
+      "alt_initials": [
+        "nyh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "千金子",
+      "pinyin": "qianjinzi",
+      "initials": "qjz",
+      "alt_initials": [
+        "qjz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "肉豆蔻",
+      "pinyin": "roudoukou",
+      "initials": "rdk",
+      "alt_initials": [
+        "rdk"
+      ],
+      "aliases": [
+        "煨肉豆蔻"
+      ],
+      "alias_initials": [
+        "wrdk"
+      ],
+      "alias_alt_initials": [
+        "wrdk",
+        "yrdk"
+      ]
+    },
+    {
+      "standard_name": "砂仁",
+      "pinyin": "sharen",
+      "initials": "sr",
+      "alt_initials": [
+        "sr"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苏合香",
+      "pinyin": "suhexiang",
+      "initials": "shx",
+      "alt_initials": [
+        "shx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "檀香",
+      "pinyin": "tanxiang",
+      "initials": "tx",
+      "alt_initials": [
+        "sx",
+        "tx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "土荆皮",
+      "pinyin": "tujingpi",
+      "initials": "tjp",
+      "alt_initials": [
+        "cjp",
+        "djp",
+        "tjp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "乌药",
+      "pinyin": "wuyao",
+      "initials": "wy",
+      "alt_initials": [
+        "wy"
+      ],
+      "aliases": [
+        "台乌药"
+      ],
+      "alias_initials": [
+        "twy"
+      ],
+      "alias_alt_initials": [
+        "swy",
+        "twy",
+        "ywy"
+      ]
+    },
+    {
+      "standard_name": "细辛",
+      "pinyin": "xixin",
+      "initials": "xx",
+      "alt_initials": [
+        "xx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "小茴香",
+      "pinyin": "xiaohuixiang",
+      "initials": "xhx",
+      "alt_initials": [
+        "xhx"
+      ],
+      "aliases": [
+        "盐小茴香",
+        "炒小茴香"
+      ],
+      "alias_initials": [
+        "yxhx",
+        "cxhx"
+      ],
+      "alias_alt_initials": [
+        "cxhx",
+        "yxhx"
+      ]
+    },
+    {
+      "standard_name": "辛夷",
+      "pinyin": "xinyi",
+      "initials": "xy",
+      "alt_initials": [
+        "xy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "徐长卿",
+      "pinyin": "xuzhangqing",
+      "initials": "xzq",
+      "alt_initials": [
+        "xcq",
+        "xzq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "洋金花",
+      "pinyin": "yangjinhua",
+      "initials": "yjh",
+      "alt_initials": [
+        "xjh",
+        "yjh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "益智",
+      "pinyin": "yizhi",
+      "initials": "yz",
+      "alt_initials": [
+        "yz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "皂角刺",
+      "pinyin": "zaojiaoci",
+      "initials": "zjc",
+      "alt_initials": [
+        "zjc",
+        "zjq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫苏梗",
+      "pinyin": "zisugeng",
+      "initials": "zsg",
+      "alt_initials": [
+        "zsg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫苏叶",
+      "pinyin": "zisuye",
+      "initials": "zsy",
+      "alt_initials": [
+        "zsx",
+        "zsy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫苏子",
+      "pinyin": "zisuzi",
+      "initials": "zsz",
+      "alt_initials": [
+        "zsz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "化橘红",
+      "pinyin": "huajuhong",
+      "initials": "hjh",
+      "alt_initials": [
+        "hjh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "五加皮",
+      "pinyin": "wujiapi",
+      "initials": "wjp",
+      "alt_initials": [
+        "wjp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "猪牙皂",
+      "pinyin": "zhuyazao",
+      "initials": "zyz",
+      "alt_initials": [
+        "zyz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "昆布",
+      "pinyin": "kunbu",
+      "initials": "kb",
+      "alt_initials": [
+        "hb",
+        "kb"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "大皂角",
+      "pinyin": "dazaojiao",
+      "initials": "dzj",
+      "alt_initials": [
+        "dzj",
+        "tzj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "威灵仙",
+      "pinyin": "weilingxian",
+      "initials": "wlx",
+      "alt_initials": [
+        "wlx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "马齿苋",
+      "pinyin": "machixian",
+      "initials": "mcx",
+      "alt_initials": [
+        "mcx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "杠板归",
+      "pinyin": "gangbangui",
+      "initials": "gbg",
+      "alt_initials": [
+        "gbg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木瓜",
+      "pinyin": "mugua",
+      "initials": "mg",
+      "alt_initials": [
+        "mg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白茅根",
+      "pinyin": "baimaogen",
+      "initials": "bmg",
+      "alt_initials": [
+        "bmg"
+      ],
+      "aliases": [
+        "鲜白茅根"
+      ],
+      "alias_initials": [
+        "xbmg"
+      ],
+      "alias_alt_initials": [
+        "xbmg"
+      ]
+    },
+    {
+      "standard_name": "百合",
+      "pinyin": "baihe",
+      "initials": "bh",
+      "alt_initials": [
+        "bh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "车前草",
+      "pinyin": "cheqiancao",
+      "initials": "cqc",
+      "alt_initials": [
+        "cqc",
+        "cqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "车前子",
+      "pinyin": "cheqianzi",
+      "initials": "cqz",
+      "alt_initials": [
+        "cqz"
+      ],
+      "aliases": [
+        "盐车前子",
+        "炒车前子"
+      ],
+      "alias_initials": [
+        "ycqz",
+        "ccqz"
+      ],
+      "alias_alt_initials": [
+        "ccqz",
+        "ycqz"
+      ]
+    },
+    {
+      "standard_name": "地骨皮",
+      "pinyin": "digupi",
+      "initials": "dgp",
+      "alt_initials": [
+        "dgp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黄蜀葵花",
+      "pinyin": "huangshukuihua",
+      "initials": "hskh",
+      "alt_initials": [
+        "hskh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "金银花",
+      "pinyin": "jinyinhua",
+      "initials": "jyh",
+      "alt_initials": [
+        "jyh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "芦根",
+      "pinyin": "lugen",
+      "initials": "lg",
+      "alt_initials": [
+        "hg",
+        "lg"
+      ],
+      "aliases": [
+        "鲜芦根"
+      ],
+      "alias_initials": [
+        "xlg"
+      ],
+      "alias_alt_initials": [
+        "xhg",
+        "xlg"
+      ]
+    },
+    {
+      "standard_name": "胖大海",
+      "pinyin": "pangdahai",
+      "initials": "pdh",
+      "alt_initials": [
+        "pdh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "忍冬藤",
+      "pinyin": "rendongteng",
+      "initials": "rdt",
+      "alt_initials": [
+        "rdt"
+      ],
+      "aliases": [
+        "金银藤"
+      ],
+      "alias_initials": [
+        "jyt"
+      ],
+      "alias_alt_initials": [
+        "jyt"
+      ]
+    },
+    {
+      "standard_name": "桑白皮",
+      "pinyin": "sangbaipi",
+      "initials": "sbp",
+      "alt_initials": [
+        "sbp"
+      ],
+      "aliases": [
+        "蜜桑白皮"
+      ],
+      "alias_initials": [
+        "msbp"
+      ],
+      "alias_alt_initials": [
+        "msbp"
+      ]
+    },
+    {
+      "standard_name": "垂盆草",
+      "pinyin": "chuipencao",
+      "initials": "cpc",
+      "alt_initials": [
+        "cpc",
+        "cpz",
+        "zpc",
+        "zpz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "冬瓜皮",
+      "pinyin": "dongguapi",
+      "initials": "dgp",
+      "alt_initials": [
+        "dgp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "钩藤",
+      "pinyin": "gouteng",
+      "initials": "gt",
+      "alt_initials": [
+        "gt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "广金钱草",
+      "pinyin": "guangjinqiancao",
+      "initials": "gjqc",
+      "alt_initials": [
+        "ajqc",
+        "ajqz",
+        "gjqc",
+        "gjqz",
+        "yjqc",
+        "yjqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "罗汉果",
+      "pinyin": "luohanguo",
+      "initials": "lhg",
+      "alt_initials": [
+        "lhg",
+        "lhl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天竺黄",
+      "pinyin": "tianzhuhuang",
+      "initials": "tzh",
+      "alt_initials": [
+        "tzh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "柏子仁",
+      "pinyin": "baiziren",
+      "initials": "bzr",
+      "alt_initials": [
+        "bzr"
+      ],
+      "aliases": [
+        "炒柏子仁"
+      ],
+      "alias_initials": [
+        "cbzr"
+      ],
+      "alias_alt_initials": [
+        "cbzr"
+      ]
+    },
+    {
+      "standard_name": "党参",
+      "pinyin": "dangshen",
+      "initials": "ds",
+      "alt_initials": [
+        "ds"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "甘草",
+      "pinyin": "gancao",
+      "initials": "gc",
+      "alt_initials": [
+        "gc",
+        "gz",
+        "hc",
+        "hz"
+      ],
+      "aliases": [
+        "炙甘草",
+        "生甘草"
+      ],
+      "alias_initials": [
+        "zgc",
+        "sgc"
+      ],
+      "alias_alt_initials": [
+        "sgc",
+        "sgz",
+        "shc",
+        "shz",
+        "zgc",
+        "zgz",
+        "zhc",
+        "zhz"
+      ]
+    },
+    {
+      "standard_name": "枸杞子",
+      "pinyin": "gouqizi",
+      "initials": "gqz",
+      "alt_initials": [
+        "gqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "合欢花",
+      "pinyin": "hehuanhua",
+      "initials": "hhh",
+      "alt_initials": [
+        "hhh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "合欢皮",
+      "pinyin": "hehuanpi",
+      "initials": "hhp",
+      "alt_initials": [
+        "hhp"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黑豆",
+      "pinyin": "heidou",
+      "initials": "hd",
+      "alt_initials": [
+        "hd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黑芝麻",
+      "pinyin": "heizhima",
+      "initials": "hzm",
+      "alt_initials": [
+        "hzm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黄精",
+      "pinyin": "huangjing",
+      "initials": "hj",
+      "alt_initials": [
+        "hj",
+        "hq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "火麻仁",
+      "pinyin": "huomaren",
+      "initials": "hmr",
+      "alt_initials": [
+        "hmr"
+      ],
+      "aliases": [
+        "炒火麻仁"
+      ],
+      "alias_initials": [
+        "chmr"
+      ],
+      "alias_alt_initials": [
+        "chmr"
+      ]
+    },
+    {
+      "standard_name": "灵芝",
+      "pinyin": "lingzhi",
+      "initials": "lz",
+      "alt_initials": [
+        "lz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "麦芽",
+      "pinyin": "maiya",
+      "initials": "my",
+      "alt_initials": [
+        "my"
+      ],
+      "aliases": [
+        "炒麦芽",
+        "焦麦芽"
+      ],
+      "alias_initials": [
+        "cmy",
+        "jmy"
+      ],
+      "alias_alt_initials": [
+        "cmy",
+        "jmy",
+        "qmy"
+      ]
+    },
+    {
+      "standard_name": "蒲黄",
+      "pinyin": "puhuang",
+      "initials": "ph",
+      "alt_initials": [
+        "bh",
+        "ph"
+      ],
+      "aliases": [
+        "蒲黄炭"
+      ],
+      "alias_initials": [
+        "pht"
+      ],
+      "alias_alt_initials": [
+        "bht",
+        "pht"
+      ]
+    },
+    {
+      "standard_name": "山药",
+      "pinyin": "shanyao",
+      "initials": "sy",
+      "alt_initials": [
+        "sy"
+      ],
+      "aliases": [
+        "淮山药",
+        "炒山药",
+        "黄山药"
+      ],
+      "alias_initials": [
+        "hsy",
+        "csy",
+        "hsy"
+      ],
+      "alias_alt_initials": [
+        "csy",
+        "hsy"
+      ]
+    },
+    {
+      "standard_name": "丝瓜络",
+      "pinyin": "sigualuo",
+      "initials": "sgl",
+      "alt_initials": [
+        "sgl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天麻",
+      "pinyin": "tianma",
+      "initials": "tm",
+      "alt_initials": [
+        "tm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "亚麻子",
+      "pinyin": "yamazi",
+      "initials": "ymz",
+      "alt_initials": [
+        "ymz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "密蒙花",
+      "pinyin": "mimenghua",
+      "initials": "mmh",
+      "alt_initials": [
+        "mmh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "石斛",
+      "pinyin": "shihu",
+      "initials": "sh",
+      "alt_initials": [
+        "sh"
+      ],
+      "aliases": [
+        "鲜石斛"
+      ],
+      "alias_initials": [
+        "xsh"
+      ],
+      "alias_alt_initials": [
+        "xsh"
+      ]
+    },
+    {
+      "standard_name": "银柴胡",
+      "pinyin": "yinchaihu",
+      "initials": "ych",
+      "alt_initials": [
+        "ych",
+        "yzh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "玉竹",
+      "pinyin": "yuzhu",
+      "initials": "yz",
+      "alt_initials": [
+        "yz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "竹茹",
+      "pinyin": "zhuru",
+      "initials": "zr",
+      "alt_initials": [
+        "zr"
+      ],
+      "aliases": [
+        "姜竹茹"
+      ],
+      "alias_initials": [
+        "jzr"
+      ],
+      "alias_alt_initials": [
+        "jzr"
+      ]
+    },
+    {
+      "standard_name": "白扁豆",
+      "pinyin": "baibiandou",
+      "initials": "bbd",
+      "alt_initials": [
+        "bbd"
+      ],
+      "aliases": [
+        "炒白扁豆"
+      ],
+      "alias_initials": [
+        "cbbd"
+      ],
+      "alias_alt_initials": [
+        "cbbd"
+      ]
+    },
+    {
+      "standard_name": "黄芪",
+      "pinyin": "huangqi",
+      "initials": "hq",
+      "alt_initials": [
+        "hc",
+        "hq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苍耳子",
+      "pinyin": "cangerzi",
+      "initials": "cez",
+      "alt_initials": [
+        "cez",
+        "crz"
+      ],
+      "aliases": [
+        "炒苍耳子"
+      ],
+      "alias_initials": [
+        "ccez"
+      ],
+      "alias_alt_initials": [
+        "ccez",
+        "ccrz"
+      ]
+    },
+    {
+      "standard_name": "大枣",
+      "pinyin": "dazao",
+      "initials": "dz",
+      "alt_initials": [
+        "dz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "刀豆",
+      "pinyin": "daodou",
+      "initials": "dd",
+      "alt_initials": [
+        "dd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "杜仲",
+      "pinyin": "duzhong",
+      "initials": "dz",
+      "alt_initials": [
+        "dz",
+        "tz"
+      ],
+      "aliases": [
+        "盐杜仲",
+        "炒杜仲"
+      ],
+      "alias_initials": [
+        "ydz",
+        "cdz"
+      ],
+      "alias_alt_initials": [
+        "cdz",
+        "ctz",
+        "ydz",
+        "ytz"
+      ]
+    },
+    {
+      "standard_name": "龙眼肉",
+      "pinyin": "longyanrou",
+      "initials": "lyr",
+      "alt_initials": [
+        "lwr",
+        "lyr"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "使君子",
+      "pinyin": "shijunzi",
+      "initials": "sjz",
+      "alt_initials": [
+        "sjz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "娑罗子",
+      "pinyin": "suoluozi",
+      "initials": "slz",
+      "alt_initials": [
+        "slz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "锁阳",
+      "pinyin": "suoyang",
+      "initials": "sy",
+      "alt_initials": [
+        "sy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "鸡冠花",
+      "pinyin": "jiguanhua",
+      "initials": "jgh",
+      "alt_initials": [
+        "jgh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "莲子",
+      "pinyin": "lianzi",
+      "initials": "lz",
+      "alt_initials": [
+        "lz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "藕节",
+      "pinyin": "oujie",
+      "initials": "oj",
+      "alt_initials": [
+        "oj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "芡实",
+      "pinyin": "qianshi",
+      "initials": "qs",
+      "alt_initials": [
+        "qs"
+      ],
+      "aliases": [
+        "炒芡实"
+      ],
+      "alias_initials": [
+        "cqs"
+      ],
+      "alias_alt_initials": [
+        "cqs"
+      ]
+    },
+    {
+      "standard_name": "菝葜",
+      "pinyin": "baqia",
+      "initials": "bq",
+      "alt_initials": [
+        "bq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "金樱子",
+      "pinyin": "jinyingzi",
+      "initials": "jyz",
+      "alt_initials": [
+        "jyz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "杜仲叶",
+      "pinyin": "duzhongye",
+      "initials": "dzy",
+      "alt_initials": [
+        "dzx",
+        "dzy",
+        "tzx",
+        "tzy"
+      ],
+      "aliases": [
+        "炒杜仲叶"
+      ],
+      "alias_initials": [
+        "cdzy"
+      ],
+      "alias_alt_initials": [
+        "cdzx",
+        "cdzy",
+        "ctzx",
+        "ctzy"
+      ]
+    },
+    {
+      "standard_name": "番泻叶",
+      "pinyin": "fanxieye",
+      "initials": "fxy",
+      "alt_initials": [
+        "bxx",
+        "bxy",
+        "fxx",
+        "fxy",
+        "pxx",
+        "pxy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "蒲公英",
+      "pinyin": "pugongying",
+      "initials": "pgy",
+      "alt_initials": [
+        "bgy",
+        "pgy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "青叶胆",
+      "pinyin": "qingyedan",
+      "initials": "qyd",
+      "alt_initials": [
+        "jxd",
+        "jxt",
+        "jyd",
+        "jyt",
+        "qxd",
+        "qxt",
+        "qyd",
+        "qyt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "人参叶",
+      "pinyin": "renshenye",
+      "initials": "rsy",
+      "alt_initials": [
+        "rsx",
+        "rsy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桑叶",
+      "pinyin": "sangye",
+      "initials": "sy",
+      "alt_initials": [
+        "sy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天冬",
+      "pinyin": "tiandong",
+      "initials": "td",
+      "alt_initials": [
+        "td"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "知母",
+      "pinyin": "zhimu",
+      "initials": "zm",
+      "alt_initials": [
+        "zm",
+        "zw"
+      ],
+      "aliases": [
+        "盐知母"
+      ],
+      "alias_initials": [
+        "yzm"
+      ],
+      "alias_alt_initials": [
+        "yzm",
+        "yzw"
+      ]
+    },
+    {
+      "standard_name": "白及",
+      "pinyin": "baiji",
+      "initials": "bj",
+      "alt_initials": [
+        "bj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "川贝母",
+      "pinyin": "chuanbeimu",
+      "initials": "cbm",
+      "alt_initials": [
+        "cbm",
+        "cbw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "大蓟",
+      "pinyin": "daji",
+      "initials": "dj",
+      "alt_initials": [
+        "dj"
+      ],
+      "aliases": [
+        "鲜大蓟"
+      ],
+      "alias_initials": [
+        "xdj"
+      ],
+      "alias_alt_initials": [
+        "xdj"
+      ]
+    },
+    {
+      "standard_name": "地黄",
+      "pinyin": "dihuang",
+      "initials": "dh",
+      "alt_initials": [
+        "dh"
+      ],
+      "aliases": [
+        "生地黄",
+        "熟地黄",
+        "鲜地黄"
+      ],
+      "alias_initials": [
+        "sdh",
+        "sdh",
+        "xdh"
+      ],
+      "alias_alt_initials": [
+        "sdh",
+        "xdh"
+      ]
+    },
+    {
+      "standard_name": "罗布麻叶",
+      "pinyin": "luobumaye",
+      "initials": "lbmy",
+      "alt_initials": [
+        "lbmx",
+        "lbmy"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木蝴蝶",
+      "pinyin": "muhudie",
+      "initials": "mhd",
+      "alt_initials": [
+        "mhd",
+        "mht"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "女贞子",
+      "pinyin": "nvzhenzi",
+      "initials": "nzz",
+      "alt_initials": [
+        "nzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "小蓟",
+      "pinyin": "xiaoji",
+      "initials": "xj",
+      "alt_initials": [
+        "xj"
+      ],
+      "aliases": [
+        "鲜小蓟"
+      ],
+      "alias_initials": [
+        "xxj"
+      ],
+      "alias_alt_initials": [
+        "xxj"
+      ]
+    },
+    {
+      "standard_name": "独一味",
+      "pinyin": "duyiwei",
+      "initials": "dyw",
+      "alt_initials": [
+        "dym",
+        "dyw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "红景天",
+      "pinyin": "hongjingtian",
+      "initials": "hjt",
+      "alt_initials": [
+        "gjt",
+        "hjt"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "木贼",
+      "pinyin": "muzei",
+      "initials": "mz",
+      "alt_initials": [
+        "mz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桑寄生",
+      "pinyin": "sangjisheng",
+      "initials": "sjs",
+      "alt_initials": [
+        "sjs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桃仁",
+      "pinyin": "taoren",
+      "initials": "tr",
+      "alt_initials": [
+        "tr",
+        "zr"
+      ],
+      "aliases": [
+        "炒桃仁"
+      ],
+      "alias_initials": [
+        "ctr"
+      ],
+      "alias_alt_initials": [
+        "ctr",
+        "czr"
+      ]
+    },
+    {
+      "standard_name": "冬凌草",
+      "pinyin": "donglingcao",
+      "initials": "dlc",
+      "alt_initials": [
+        "dlc",
+        "dlz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "菊花",
+      "pinyin": "juhua",
+      "initials": "jh",
+      "alt_initials": [
+        "jh"
+      ],
+      "aliases": [
+        "杭菊花"
+      ],
+      "alias_initials": [
+        "hjh"
+      ],
+      "alias_alt_initials": [
+        "hjh",
+        "kjh"
+      ]
+    },
+    {
+      "standard_name": "莱菔子",
+      "pinyin": "laifuzi",
+      "initials": "lfz",
+      "alt_initials": [
+        "lfz"
+      ],
+      "aliases": [
+        "炒莱菔子"
+      ],
+      "alias_initials": [
+        "clfz"
+      ],
+      "alias_alt_initials": [
+        "clfz"
+      ]
+    },
+    {
+      "standard_name": "平贝母",
+      "pinyin": "pingbeimu",
+      "initials": "pbm",
+      "alt_initials": [
+        "bbm",
+        "bbw",
+        "pbm",
+        "pbw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "石韦",
+      "pinyin": "shiwei",
+      "initials": "sw",
+      "alt_initials": [
+        "sw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "伊贝母",
+      "pinyin": "yibeimu",
+      "initials": "ybm",
+      "alt_initials": [
+        "ybm",
+        "ybw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "百部",
+      "pinyin": "baibu",
+      "initials": "bb",
+      "alt_initials": [
+        "bb",
+        "bp",
+        "mb",
+        "mp"
+      ],
+      "aliases": [
+        "蜜百部"
+      ],
+      "alias_initials": [
+        "mbb"
+      ],
+      "alias_alt_initials": [
+        "mbb",
+        "mbp",
+        "mmb",
+        "mmp"
+      ]
+    },
+    {
+      "standard_name": "白术",
+      "pinyin": "baizhu",
+      "initials": "bz",
+      "alt_initials": [
+        "bs",
+        "bz"
+      ],
+      "aliases": [
+        "炒白术",
+        "生白术",
+        "麸炒白术"
+      ],
+      "alias_initials": [
+        "cbz",
+        "sbz",
+        "fcbz"
+      ],
+      "alias_alt_initials": [
+        "cbs",
+        "cbz",
+        "fcbs",
+        "fcbz",
+        "sbs",
+        "sbz"
+      ]
+    },
+    {
+      "standard_name": "鸡血藤",
+      "pinyin": "jixueteng",
+      "initials": "jxt",
+      "alt_initials": [
+        "jxt"
+      ],
+      "aliases": [
+        "大血藤"
+      ],
+      "alias_initials": [
+        "dxt"
+      ],
+      "alias_alt_initials": [
+        "dxt",
+        "txt"
+      ]
+    },
+    {
+      "standard_name": "白果",
+      "pinyin": "baiguo",
+      "initials": "bg",
+      "alt_initials": [
+        "bg",
+        "bl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "何首乌",
+      "pinyin": "heshouwu",
+      "initials": "hsw",
+      "alt_initials": [
+        "hsw"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "白蔹",
+      "pinyin": "bailian",
+      "initials": "bl",
+      "alt_initials": [
+        "bl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "郁李仁",
+      "pinyin": "yuliren",
+      "initials": "ylr",
+      "alt_initials": [
+        "ylr"
+      ],
+      "aliases": [
+        "炒郁李仁"
+      ],
+      "alias_initials": [
+        "cylr"
+      ],
+      "alias_alt_initials": [
+        "cylr"
+      ]
+    },
+    {
+      "standard_name": "决明子",
+      "pinyin": "juemingzi",
+      "initials": "jmz",
+      "alt_initials": [
+        "jmz"
+      ],
+      "aliases": [
+        "炒决明子"
+      ],
+      "alias_initials": [
+        "cjmz"
+      ],
+      "alias_alt_initials": [
+        "cjmz"
+      ]
+    },
+    {
+      "standard_name": "玄参",
+      "pinyin": "xuancan",
+      "initials": "xc",
+      "alt_initials": [
+        "xc"
+      ],
+      "aliases": [
+        "元参"
+      ],
+      "alias_initials": [
+        "yc"
+      ],
+      "alias_alt_initials": [
+        "yc",
+        "ys"
+      ]
+    },
+    {
+      "standard_name": "川牛膝",
+      "pinyin": "chuanniuxi",
+      "initials": "cnx",
+      "alt_initials": [
+        "cnx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牛膝",
+      "pinyin": "niuxi",
+      "initials": "nx",
+      "alt_initials": [
+        "nx"
+      ],
+      "aliases": [
+        "怀牛膝",
+        "酒牛膝"
+      ],
+      "alias_initials": [
+        "hnx",
+        "jnx"
+      ],
+      "alias_alt_initials": [
+        "fnx",
+        "hnx",
+        "jnx"
+      ]
+    },
+    {
+      "standard_name": "麻黄根",
+      "pinyin": "mahuanggen",
+      "initials": "mhg",
+      "alt_initials": [
+        "mhg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "瓜蒌",
+      "pinyin": "gualou",
+      "initials": "gl",
+      "alt_initials": [
+        "gl"
+      ],
+      "aliases": [
+        "全瓜蒌",
+        "瓜蒌皮",
+        "瓜蒌仁"
+      ],
+      "alias_initials": [
+        "qgl",
+        "glp",
+        "glr"
+      ],
+      "alias_alt_initials": [
+        "glp",
+        "glr",
+        "qgl"
+      ]
+    },
+    {
+      "standard_name": "鸡骨草",
+      "pinyin": "jigucao",
+      "initials": "jgc",
+      "alt_initials": [
+        "jgc",
+        "jgz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "西洋参",
+      "pinyin": "xiyangshen",
+      "initials": "xys",
+      "alt_initials": [
+        "xys"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "追风七（蓝布正）",
+      "pinyin": "zhuifengqi（lanbuzheng）",
+      "initials": "zfq（lbz）",
+      "alt_initials": [
+        "zfq（lbz）"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "太子参",
+      "pinyin": "taizishen",
+      "initials": "tzs",
+      "alt_initials": [
+        "tzs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "麦冬",
+      "pinyin": "maidong",
+      "initials": "md",
+      "alt_initials": [
+        "md"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "明党参",
+      "pinyin": "mingdangshen",
+      "initials": "mds",
+      "alt_initials": [
+        "mds"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "天花粉",
+      "pinyin": "tianhuafen",
+      "initials": "thf",
+      "alt_initials": [
+        "thf"
+      ],
+      "aliases": [
+        "栝楼根"
+      ],
+      "alias_initials": [
+        "glg"
+      ],
+      "alias_alt_initials": [
+        "glg",
+        "klg",
+        "tlg"
+      ]
+    },
+    {
+      "standard_name": "人参",
+      "pinyin": "renshen",
+      "initials": "rs",
+      "alt_initials": [
+        "rs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "红参",
+      "pinyin": "hongshen",
+      "initials": "hs",
+      "alt_initials": [
+        "hs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "玫瑰花",
+      "pinyin": "meiguihua",
+      "initials": "mgh",
+      "alt_initials": [
+        "mgh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "三七",
+      "pinyin": "sanqi",
+      "initials": "sq",
+      "alt_initials": [
+        "sq"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "月季花",
+      "pinyin": "yuejihua",
+      "initials": "yjh",
+      "alt_initials": [
+        "rjh",
+        "yjh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "淫羊藿",
+      "pinyin": "yinyanghuo",
+      "initials": "yyh",
+      "alt_initials": [
+        "yyh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "山慈菇",
+      "pinyin": "shancigu",
+      "initials": "scg",
+      "alt_initials": [
+        "scg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "三白草",
+      "pinyin": "sanbaicao",
+      "initials": "sbc",
+      "alt_initials": [
+        "sbc",
+        "sbz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "葛根",
+      "pinyin": "gegen",
+      "initials": "gg",
+      "alt_initials": [
+        "gg"
+      ],
+      "aliases": [
+        "粉葛",
+        "煨葛根"
+      ],
+      "alias_initials": [
+        "fg",
+        "wgg"
+      ],
+      "alias_alt_initials": [
+        "fg",
+        "wgg",
+        "ygg"
+      ]
+    },
+    {
+      "standard_name": "蓖麻子",
+      "pinyin": "bimazi",
+      "initials": "bmz",
+      "alt_initials": [
+        "bmz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "谷精草",
+      "pinyin": "gujingcao",
+      "initials": "gjc",
+      "alt_initials": [
+        "gjc",
+        "gjz",
+        "gqc",
+        "gqz",
+        "ljc",
+        "ljz",
+        "lqc",
+        "lqz",
+        "yjc",
+        "yjz",
+        "yqc",
+        "yqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "菟丝子",
+      "pinyin": "tusizi",
+      "initials": "tsz",
+      "alt_initials": [
+        "tsz"
+      ],
+      "aliases": [
+        "盐菟丝子"
+      ],
+      "alias_initials": [
+        "ytsz"
+      ],
+      "alias_alt_initials": [
+        "ytsz"
+      ]
+    },
+    {
+      "standard_name": "附子",
+      "pinyin": "fuzi",
+      "initials": "fz",
+      "alt_initials": [
+        "bz",
+        "fz"
+      ],
+      "aliases": [
+        "制附子",
+        "炮附子",
+        "黑顺片",
+        "白附片"
+      ],
+      "alias_initials": [
+        "zfz",
+        "pfz",
+        "hsp",
+        "bfp"
+      ],
+      "alias_alt_initials": [
+        "bbp",
+        "bbz",
+        "bfp",
+        "bfz",
+        "hsp",
+        "pbz",
+        "pfz",
+        "zbz",
+        "zfz"
+      ]
+    },
+    {
+      "standard_name": "肉桂",
+      "pinyin": "rougui",
+      "initials": "rg",
+      "alt_initials": [
+        "rg"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "防风",
+      "pinyin": "fangfeng",
+      "initials": "ff",
+      "alt_initials": [
+        "ff"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "八角茴香",
+      "pinyin": "bajiaohuixiang",
+      "initials": "bjhx",
+      "alt_initials": [
+        "bjhx"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "巴戟天",
+      "pinyin": "bajitian",
+      "initials": "bjt",
+      "alt_initials": [
+        "bjt"
+      ],
+      "aliases": [
+        "盐巴戟天"
+      ],
+      "alias_initials": [
+        "ybjt"
+      ],
+      "alias_alt_initials": [
+        "ybjt"
+      ]
+    },
+    {
+      "standard_name": "当归",
+      "pinyin": "danggui",
+      "initials": "dg",
+      "alt_initials": [
+        "dg"
+      ],
+      "aliases": [
+        "全当归",
+        "当归身",
+        "当归尾",
+        "酒当归"
+      ],
+      "alias_initials": [
+        "qdg",
+        "dgs",
+        "dgw",
+        "jdg"
+      ],
+      "alias_alt_initials": [
+        "dgj",
+        "dgs",
+        "dgw",
+        "dgy",
+        "jdg",
+        "qdg"
+      ]
+    },
+    {
+      "standard_name": "甘松",
+      "pinyin": "gansong",
+      "initials": "gs",
+      "alt_initials": [
+        "gs",
+        "hs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "桂枝",
+      "pinyin": "guizhi",
+      "initials": "gz",
+      "alt_initials": [
+        "gz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "黑种草子",
+      "pinyin": "heizhongcaozi",
+      "initials": "hzcz",
+      "alt_initials": [
+        "hzcz",
+        "hzzz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "韭菜子",
+      "pinyin": "jiucaizi",
+      "initials": "jcz",
+      "alt_initials": [
+        "jcz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "海金沙",
+      "pinyin": "haijinsha",
+      "initials": "hjs",
+      "alt_initials": [
+        "hjs"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "紫草",
+      "pinyin": "zicao",
+      "initials": "zc",
+      "alt_initials": [
+        "zc",
+        "zz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "苏木",
+      "pinyin": "sumu",
+      "initials": "sm",
+      "alt_initials": [
+        "sm"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "血竭",
+      "pinyin": "xuejie",
+      "initials": "xj",
+      "alt_initials": [
+        "xj"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "金钱草",
+      "pinyin": "jinqiancao",
+      "initials": "jqc",
+      "alt_initials": [
+        "jqc",
+        "jqz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "肉苁蓉",
+      "pinyin": "roucongrong",
+      "initials": "rcr",
+      "alt_initials": [
+        "rcr"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "墨旱莲",
+      "pinyin": "mohanlian",
+      "initials": "mhl",
+      "alt_initials": [
+        "mhl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "赤小豆",
+      "pinyin": "chixiaodou",
+      "initials": "cxd",
+      "alt_initials": [
+        "cxd"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "青果",
+      "pinyin": "qingguo",
+      "initials": "qg",
+      "alt_initials": [
+        "jg",
+        "jl",
+        "qg",
+        "ql"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "酸枣仁",
+      "pinyin": "suanzaoren",
+      "initials": "szr",
+      "alt_initials": [
+        "szr"
+      ],
+      "aliases": [
+        "炒酸枣仁"
+      ],
+      "alias_initials": [
+        "cszr"
+      ],
+      "alias_alt_initials": [
+        "cszr"
+      ]
+    },
+    {
+      "standard_name": "山楂",
+      "pinyin": "shanzha",
+      "initials": "sz",
+      "alt_initials": [
+        "sz"
+      ],
+      "aliases": [
+        "炒山楂",
+        "焦山楂"
+      ],
+      "alias_initials": [
+        "csz",
+        "jsz"
+      ],
+      "alias_alt_initials": [
+        "csz",
+        "jsz",
+        "qsz"
+      ]
+    },
+    {
+      "standard_name": "覆盆子",
+      "pinyin": "fupenzi",
+      "initials": "fpz",
+      "alt_initials": [
+        "fpz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "南五味子",
+      "pinyin": "nanwuweizi",
+      "initials": "nwwz",
+      "alt_initials": [
+        "nwmz",
+        "nwwz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "五味子",
+      "pinyin": "wuweizi",
+      "initials": "wwz",
+      "alt_initials": [
+        "wmz",
+        "wwz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "石膏",
+      "pinyin": "shigao",
+      "initials": "sg",
+      "alt_initials": [
+        "sg"
+      ],
+      "aliases": [
+        "煅石膏"
+      ],
+      "alias_initials": [
+        "dsg"
+      ],
+      "alias_alt_initials": [
+        "dsg"
+      ]
+    },
+    {
+      "standard_name": "鳖甲",
+      "pinyin": "biejia",
+      "initials": "bj",
+      "alt_initials": [
+        "bj"
+      ],
+      "aliases": [
+        "醋鳖甲"
+      ],
+      "alias_initials": [
+        "cbj"
+      ],
+      "alias_alt_initials": [
+        "cbj",
+        "zbj"
+      ]
+    },
+    {
+      "standard_name": "地龙",
+      "pinyin": "dilong",
+      "initials": "dl",
+      "alt_initials": [
+        "dl"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "珍珠",
+      "pinyin": "zhenzhu",
+      "initials": "zz",
+      "alt_initials": [
+        "zz"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    },
+    {
+      "standard_name": "牡蛎",
+      "pinyin": "muli",
+      "initials": "ml",
+      "alt_initials": [
+        "ml"
+      ],
+      "aliases": [
+        "煅牡蛎"
+      ],
+      "alias_initials": [
+        "dml"
+      ],
+      "alias_alt_initials": [
+        "dml"
+      ]
+    },
+    {
+      "standard_name": "龟甲",
+      "pinyin": "guijia",
+      "initials": "gj",
+      "alt_initials": [
+        "gj"
+      ],
+      "aliases": [
+        "醋龟甲"
+      ],
+      "alias_initials": [
+        "cgj"
+      ],
+      "alias_alt_initials": [
+        "cgj",
+        "zgj"
+      ]
+    },
+    {
+      "standard_name": "牛黄",
+      "pinyin": "niuhuang",
+      "initials": "nh",
+      "alt_initials": [
+        "nh"
+      ],
+      "aliases": [],
+      "alias_initials": [],
+      "alias_alt_initials": []
+    }
+  ]
+}

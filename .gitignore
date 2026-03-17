@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv-sync/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+
+# Environments & Secrets
+.env
+.env.*
+.env.local
+.env.*.local
+*.bak
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Mac
+.AppleDouble
+.LSOverride
+._*
+
+# Node (in case it's in root)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Databases
+*.db
+*.sqlite3
+sql_app.db
+*.dump
+*.sql
+*.backup
+
+# 用户数据
+data/annotations/
+data/uploads/
+
+# 杂项
+nul
+test_output.txt
+*_records.json
+android_app/gradle/gradle-*/
